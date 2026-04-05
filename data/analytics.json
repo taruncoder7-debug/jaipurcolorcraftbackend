@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "logins": 3,
+    "failedLogins": 1,
+    "lastLoginAt": "2026-02-21T04:10:26.806Z",
+    "contentUpdates": 1,
+    "lastContentUpdateAt": "2026-02-21T04:09:42.176Z",
+    "uploads": 1,
+    "lastUploadAt": "2026-02-20T12:29:32.792Z"
+  },
+  "leads": {
+    "contactSubmissions": 0,
+    "lastContactAt": null,
+    "siteVisitSubmissions": 0,
+    "lastSiteVisitAt": null
+  },
+  "traffic": {
+    "totalApiRequests": 125,
+    "endpoints": {
+      "GET /admin/analytics": 43,
+      "GET /content": 55,
+      "POST /admin/upload-image": 1,
+      "POST /admin/login": 5,
+      "PUT /content": 1,
+      "POST /booking": 17,
+      "GET /health": 3
+    }
+  }
+}
